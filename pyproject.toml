@@ -9,6 +9,7 @@ authors = [
 dependencies = [
     "cryptography>=50.0.0,<52.0.0",
     "jamer>=1.0.2,<2.0.0",
+    "requests>=1.0.0,<3.0.0",
     "resinf>=1.0.4,<2.0.0",
     "utilo>=2.113.0,<3.0.0",
 ]
