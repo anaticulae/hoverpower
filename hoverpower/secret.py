@@ -17,7 +17,10 @@ import hoverpower.path
 
 DEFAULT_SECRET = b'ohrfFMW4YeHu96rkblrD-i4PEIsV_5jFCfZWfgkUgLk='
 
-HOVERPOWER_SECRET = os.environ.get('HOVERPOWER_SECRET', DEFAULT_SECRET)
+try:
+    HOVERPOWER_SECRET: bytes = os.environ['HOVERPOWER_SECRET'].encode('utf8')
+except KeyError:
+    HOVERPOWER_SECRET: bytes = DEFAULT_SECRET
 
 
 def invalid_secret_msg() -> str:
@@ -54,7 +57,7 @@ def encrypt(path: str) -> bytes:
 
 def create_secret():
     key = cryptography.fernet.Fernet.generate_key()
-    print(key)
+    utilo.log(key)
 
 
 def make_private():
