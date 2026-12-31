@@ -9,8 +9,8 @@ authors = [
 dependencies = [
     "resinf>=1.0.4,<2.0.0",
     "jamer>=1.0.2,<2.0.0",
-    "utilo>=2.112.3,<3.0.0",
-    "cryptography>=50.0.2,<51.0.0",
+    "utilo>=2.113.0,<3.0.0",
+    "cryptography>=50.0.0,<52.0.0",
 ]
 keywords = []
 classifiers = [
@@ -29,7 +29,7 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 dev = [
-    "utilotest>=1.1.1,<2.0.0",
+    "utilotest>=1.2.0,<2.0.0",
     "pdflog==1.0.2",
 ]
 
