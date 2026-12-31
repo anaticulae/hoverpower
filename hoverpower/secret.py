@@ -54,7 +54,7 @@ def encrypt(path: str) -> bytes:
 
 def create_secret():
     key = cryptography.fernet.Fernet.generate_key()
-    print(key)
+    utilo.log(key)
 
 
 def make_private():
