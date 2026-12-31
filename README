@@ -30,7 +30,6 @@ baw sync all
 pip install .[dev]
 
 export HOVERPOWER_STORE=~/hoverpower/hoverpower/repo
-# export HOVERPOWER_SECRET=
 
 powerdecrypt
 
