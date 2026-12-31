@@ -1,6 +1,45 @@
 # CHANGELOG
 
 
+## v1.8.2 (2026-12-31)
+
+### Chores
+
+- **docker**: Adjust workspace
+  ([`340a3a1`](https://github.com/anaticulae/hoverpower/commit/340a3a1021db21a88154f541fd5d1000baa75ec1))
+
+- **docker**: Copy missing files
+  ([`bc0818f`](https://github.com/anaticulae/hoverpower/commit/bc0818fa070f43ae9c2b145ca65b8b1d8f2cd373))
+
+- **docker**: Upgrade docker base images
+  ([`72610a5`](https://github.com/anaticulae/hoverpower/commit/72610a5cc978e5b43215b5b83f7e4729ecdae8e6))
+
+- **github**: Upgrade recipes
+  ([`75af062`](https://github.com/anaticulae/hoverpower/commit/75af06268ed1633a60541081cbe49fb84bd208c5))
+
+- **pyproject**: Add missing library
+  ([`0bb6005`](https://github.com/anaticulae/hoverpower/commit/0bb6005647bafdfda8812216ef5fbaa3238165b1))
+
+- **pyproject**: Release on every commit
+  ([`9c0f791`](https://github.com/anaticulae/hoverpower/commit/9c0f791a299d759ff6e0ccf59fc8292693ce3439))
+
+- **pyproject**: Sort requirements
+  ([`470ebb4`](https://github.com/anaticulae/hoverpower/commit/470ebb4280b6675a3b92c5467f941095e6dfa61c))
+
+- **requirements**: Upgrade pyproject.toml
+  ([`075e971`](https://github.com/anaticulae/hoverpower/commit/075e971844b9693259907ae7bfcd4820b12bd70e))
+
+### Documentation
+
+- **readme**: Remove dirt
+  ([`1b1a9d4`](https://github.com/anaticulae/hoverpower/commit/1b1a9d4d55fb1d301063bbced45e9343a4d48f2c))
+
+### Refactoring
+
+- **secret**: Use logger
+  ([`be17cac`](https://github.com/anaticulae/hoverpower/commit/be17cac77ab3053f393d37a06b5b1557653f7b5a))
+
+
 ## v1.8.1 (2026-11-19)
 
 ### Bug Fixes
