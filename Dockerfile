@@ -9,7 +9,7 @@
 
 FROM ghcr.io/anaticulae/baw:v1.91.3
 
-ENV HOVERPOWER_STORE=/var/workdir/hoverpower/repo
+ENV HOVERPOWER_STORE=/workspace/hoverpower/repo
 
 WORKDIR /var/install
 
@@ -22,6 +22,6 @@ COPY . /var/install
 
 RUN pip install .
 
-WORKDIR /var/workdir
+WORKDIR /workspace
 
 ENTRYPOINT ["sh", "-c"]
