@@ -13,7 +13,7 @@ ENV HOVERPOWER_STORE=/workspace/hoverpower/repo
 
 WORKDIR /var/install
 
-COPY pyproject.toml .
+COPY pyproject.toml README LICENSE .
 
 RUN pip install .[dev]
 RUN pip install .
